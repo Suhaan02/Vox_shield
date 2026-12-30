@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VoxGuard" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:colorBackground">@color/vg_bg</item>
+        <item name="colorPrimary">@color/vg_blue_600</item>
+        <item name="android:statusBarColor">@color/vg_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

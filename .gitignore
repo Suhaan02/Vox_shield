@@ -1,0 +1,27 @@
+# Node / Vite
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+backend/.env
+
+# Android Studio / Gradle
+android-overlay/build/
+android-overlay/app/build/
+android-overlay/.gradle/
+android-overlay/local.properties
+android-overlay/.idea/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
